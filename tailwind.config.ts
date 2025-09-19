@@ -47,6 +47,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        "fresh-green": "hsl(var(--fresh-green))",
+        "fresh-green-light": "hsl(var(--fresh-green-light))",
+        "warm-orange": "hsl(var(--warm-orange))",
+        "warm-orange-light": "hsl(var(--warm-orange-light))",
+        "ingredient-tag": "hsl(var(--ingredient-tag))",
+        "recipe-shadow": "hsl(var(--recipe-shadow))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
